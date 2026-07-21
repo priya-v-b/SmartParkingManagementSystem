@@ -1,0 +1,243 @@
+/* ==========================
+   Google Font
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* ==========================
+   Layout
+========================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================
+   Sidebar
+========================== */
+
+.sidebar{
+    width:260px;
+    background:linear-gradient(180deg,#0f172a,#1e3a8a);
+    color:#fff;
+    padding:25px 0;
+    position:fixed;
+    height:100%;
+    box-shadow:4px 0 20px rgba(0,0,0,.15);
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:45px;
+    color:#38bdf8;
+}
+
+.logo h3{
+    margin-top:10px;
+    font-weight:600;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    padding:16px 30px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.sidebar ul li i{
+    margin-right:12px;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active{
+    background:rgba(255,255,255,.15);
+    border-left:5px solid #38bdf8;
+}
+
+/* ==========================
+   Main Content
+========================== */
+
+.content{
+    margin-left:260px;
+    width:100%;
+    padding:35px;
+}
+
+/* ==========================
+   Top Bar
+========================== */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    padding:20px 30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.topbar h2{
+    font-weight:600;
+    color:#1e293b;
+}
+
+.topbar p{
+    color:#64748b;
+    margin-top:5px;
+}
+
+#currentDateTime{
+    color:#0f172a;
+    font-weight:600;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.booking-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    margin-top:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.booking-card:hover{
+    transform:translateY(-5px);
+}
+
+.booking-card h4{
+    margin-bottom:25px;
+    color:#1e3a8a;
+    font-weight:600;
+}
+
+.booking-card h4 i{
+    color:#2563eb;
+    margin-right:8px;
+}
+
+/* ==========================
+   Form
+========================== */
+
+.form-label{
+    font-weight:500;
+}
+
+.form-control{
+    border-radius:12px;
+    height:48px;
+}
+
+.form-control:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+}
+
+/* ==========================
+   Button
+========================== */
+
+.btn-primary{
+    background:linear-gradient(90deg,#2563eb,#1d4ed8);
+    border:none;
+    border-radius:12px;
+    padding:12px;
+    font-weight:600;
+}
+
+.btn-primary:hover{
+    background:linear-gradient(90deg,#1d4ed8,#1e40af);
+}
+
+.btn-success{
+    border-radius:12px;
+    padding:10px 25px;
+}
+
+/* ==========================
+   Booking Details
+========================== */
+
+.details p{
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.details strong{
+    color:#1e293b;
+}
+
+.badge{
+    font-size:14px;
+    padding:8px 14px;
+    border-radius:20px;
+}
+
+#qrImage{
+    border-radius:12px;
+    border:4px solid #e2e8f0;
+    padding:10px;
+    background:white;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+.sidebar{
+    width:220px;
+}
+
+.content{
+    margin-left:220px;
+}
+
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.content{
+    margin-left:0;
+}
+
+.topbar{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+}
